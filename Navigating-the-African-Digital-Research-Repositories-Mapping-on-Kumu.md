@@ -26,6 +26,12 @@ Above, we have used terms such as nodes and elements. These are only two of a la
 #### Elements, connections, and loops
 In Kumu, you can use elements, connections, and loops to represent your system or network. Visually speaking, elements are circles, connections are lines between the elements, and loops are groups of two or more connections.
 
+![Elements illustration](https://github.com/AfricArxiv/African-Digital-Research-Repositories-Mapping/blob/main/Media/elements-connections-loops-bold.png)
+
+An example of an element with different connections is the one below:
+
+!
+
 
 
 
