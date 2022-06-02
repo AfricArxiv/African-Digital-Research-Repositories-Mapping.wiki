@@ -30,7 +30,8 @@ In Kumu, you can use elements, connections, and loops to represent your system o
 
 An example of an element with different connections is the one below:
 
-!
+![Nigeria element](https://github.com/AfricArxiv/African-Digital-Research-Repositories-Mapping/blob/main/Media/Element_Nigeria.png)
+
 
 
 
