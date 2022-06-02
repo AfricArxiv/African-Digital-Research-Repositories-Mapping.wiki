@@ -12,4 +12,20 @@ However, if you need to, you can create a free account [here!](https://kumu.io/j
 
 The landing page of the direct link will lead to the page displayed below:
 
+![African Digital Repositories Landing Page](https://github.com/AfricArxiv/African-Digital-Research-Repositories-Mapping/blob/main/Media/2022-06-02%20(31).png)
+
+### Exploring the Map
+
+Explore this map by clicking on individual nodes and see descriptions, websites and other information about the repositories.
+With the navigation buttons to the right, you can zoom in and out, select and focus on specific elements.
+
+### The map's architecture
+
+Above, we have used terms such as nodes and elements. These are only two of a larger glossary of terms used to explain sections of the maps.
+
+#### Elements, connections, and loops
+In Kumu, you can use elements, connections, and loops to represent your system or network. Visually speaking, elements are circles, connections are lines between the elements, and loops are groups of two or more connections.
+
+
+
 
