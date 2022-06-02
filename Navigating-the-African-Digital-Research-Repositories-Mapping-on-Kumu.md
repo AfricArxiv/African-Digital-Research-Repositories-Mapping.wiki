@@ -32,7 +32,25 @@ An example of an element (Nigeria) with different connections(repositories, libr
 
 ![Nigeria element](https://github.com/AfricArxiv/African-Digital-Research-Repositories-Mapping/blob/main/Media/Element_Nigeria.png)
 
-### Field 
+#### Field 
+Each element, connection, and loop can hold additional rich information about the item. This information is stored in fields, which in our case has the following elements: 
+- Label
+- Type
+- File Type 
+- URL
+- Country
+- Region
+- Host Institution
+- Languages
+- Software
+- Open Science Policy
+- ROR ID
+- Wikidata (URL)
+- Description
+
+
+
+
 
 
 
