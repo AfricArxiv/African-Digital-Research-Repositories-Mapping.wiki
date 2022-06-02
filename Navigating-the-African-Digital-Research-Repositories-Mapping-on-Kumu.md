@@ -28,9 +28,13 @@ In Kumu, you can use elements, connections, and loops to represent your system o
 
 ![Elements illustration](https://github.com/AfricArxiv/African-Digital-Research-Repositories-Mapping/blob/main/Media/elements-connections-loops-bold.png)
 
-An example of an element with different connections is the one below:
+An example of an element (Nigeria) with different connections(repositories, libraries, institutions) is the one below:
 
 ![Nigeria element](https://github.com/AfricArxiv/African-Digital-Research-Repositories-Mapping/blob/main/Media/Element_Nigeria.png)
+
+### Field 
+
+
 
 
 
