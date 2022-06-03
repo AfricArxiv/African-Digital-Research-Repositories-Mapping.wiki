@@ -8,7 +8,7 @@ You can access the African Digital Research Repositories on KUMU by clicking on 
 
 However, if you need to, you can create a free account [here!](https://kumu.io/join).
 
-### The view
+### The Landing Page
 
 The landing page of the direct link will lead to the page displayed below:
 
@@ -48,7 +48,9 @@ Each element, connection, and loop can hold additional rich information about th
 - Wikidata (URL)
 - Description
 
+### Changing the view
 
+The map is currently set at a default view that displays the elements as Institutions. One can go to the settings 
 
 
 
