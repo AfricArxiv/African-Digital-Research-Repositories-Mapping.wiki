@@ -50,7 +50,18 @@ Each element, connection, and loop can hold additional rich information about th
 
 ### Changing the view
 
-The map is currently set at a default view that displays the elements as Institutions. One can go to the settings 
+The map is currently set at a default view that displays the elements as Institutions. From the settings page, as can be seen below, one can change the view of the map by using the different options provided.  For example, by changing the connections(Connect by) one can group the institutions by country
+
+![Settings Page](https://github.com/AfricArxiv/African-Digital-Research-Repositories-Mapping/blob/main/Media/settings%20page.png)
+
+
+Learn more about how Kumu works [here!](https://docs.kumu.io/getting-started/kumu-101.html)
+
+
+
+
+
+
 
 
 
